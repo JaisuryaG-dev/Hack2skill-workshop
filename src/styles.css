@@ -1,0 +1,212 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+    'Segoe UI', sans-serif;
+  background: #08111c;
+  color: #e5eef9;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top center, rgba(73, 121, 255, 0.18), transparent 30%),
+    linear-gradient(180deg, #07101c 0%, #02060f 100%);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 32px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #7aa8ff;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-size: 0.78rem;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.05;
+  max-width: 11ch;
+}
+
+.content-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+}
+
+.hero-card,
+.feature-card,
+.assistant-card {
+  background: rgba(16, 32, 58, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(18px);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 20px 80px rgba(0, 0, 0, 0.18);
+}
+
+.hero-card h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+.hero-card p,
+.assistant-card p {
+  max-width: 40rem;
+  margin-bottom: 24px;
+  color: #cbd5eb;
+}
+
+.assistant-panel {
+  display: grid;
+  gap: 20px;
+}
+
+.assistant-card h2 {
+  margin-top: 0;
+}
+
+.assistant-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.assistant-actions button,
+.assistant-input input {
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.assistant-actions button {
+  padding: 12px 16px;
+  background: rgba(85, 152, 255, 0.15);
+  color: #e7f1ff;
+  cursor: pointer;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.assistant-actions button:hover {
+  transform: translateY(-1px);
+  background: rgba(90, 160, 255, 0.26);
+}
+
+.assistant-input input {
+  width: 100%;
+  padding: 14px 18px;
+  background: rgba(10, 22, 42, 0.9);
+  color: #f5fbff;
+}
+
+.universe-shell {
+  position: relative;
+  height: 360px;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.universe-shell canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.universe-label {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  background: rgba(5, 17, 34, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  padding: 14px 18px;
+  color: #e9f3ff;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 16px 18px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(10, 22, 42, 0.84);
+  color: #e8f1ff;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.suggestion-chip {
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: none;
+  background: rgba(74, 116, 255, 0.18);
+  color: #dbe9ff;
+  cursor: pointer;
+  transition: transform 150ms ease, background-color 150ms ease;
+}
+
+.suggestion-chip:hover {
+  transform: translateY(-1px);
+  background: rgba(83, 141, 255, 0.3);
+}
+
+.empty-state {
+  margin: 0;
+  color: #8fa4c9;
+}
+
+.feature-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.feature-card {
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(122, 168, 255, 0.22);
+}
+
+.feature-card h3 {
+  margin: 0 0 10px;
+}
+
+.feature-card p {
+  margin: 0;
+  color: #b5c4dd;
+}
+
+@media (max-width: 980px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
